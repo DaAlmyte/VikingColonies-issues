@@ -1,7 +1,9 @@
 # Settings
 
 The settings live in `BepInEx/config/daalmyte.vikingcolonies.cfg` (or press F1 with a configuration manager mod). On a
-server, everyone uses the server's values.
+server, everyone uses the server's values. Since 1.9.0 F1 lists only what is yours: your own settings below, Hugin's tips,
+the feedback ask, the keys and VerboseLog. The colony's rules and numbers are under the window's "Advanced settings" tick,
+and the test tools' settings stay in the file only.
 
 Six of them are each player's own, and since 1.7.0 you can change them in the game: open the camp's window, go to The
 camp tab and use the Your settings box under Keep in stock. Hugin's tips, words over heads and small talk are ticks. A
@@ -18,7 +20,7 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Town Hall | SettlersPerLevel | 5 | 0–50 | more settlers per level above 1 |
 | Town Hall | Level2Cost … Level5Cost | see [Buildings](Buildings.md#chieftains-camp) | text | materials the camp uses up from its chest when it is raised, written as `Prefab:count` separated by commas (e.g. `Wood:40, Stone:20, DeerHide:10`); empty: only the trophies |
 | Town Hall | BeatenBossesCount | true | none | a Forsaken the world has already beaten counts as if its trophy were shown at the camp (a trophy on the sacrificial stones can't be taken back); off: only trophies shown at the camp count |
-| Colony | StartingCitizens | 4 | 0–10 | settlers who arrive when a Chieftain's Camp is founded |
+| Colony | StartingCitizens | 4 | 1–10 | settlers who arrive when a Chieftain's Camp is founded |
 | Colony | ColonyRadius | 50 | 20–150 | metres around a level-1 Chieftain's Camp (more per level: `Town Hall.RadiusPerLevel`) |
 | Colony | MaxReach | 150 | 50–500 | how far from the camp the colony's area may reach with its Watchtowers (1.1); of a tower near it only the part of its circle within reach counts |
 | Colony | SettlersSafeFromTrees | true | none | settlers aren't hurt by falling trees and rolling logs (players still are) |
@@ -28,12 +30,13 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Colony | SettlersEat | true | none | settlers eat one food item a day from the colony's chests; one who finds none is hungry |
 | Colony | HungryWorkSpeed | 0.5 | 0.1–1 | how fast a hungry settler works (1 = as fast as a fed one) |
 | Colony | NewcomersPerDay | 1 | 0–5 | newcomers who may arrive each day while there's a free bed and food; 0 = none |
-| Colony | NewcomerFood | 5 | 0–50 | food items in the camp's chest a newcomer needs and eats on arrival |
+| Colony | NewcomerFood | 5 | 0–50 | food items in the camp's chest a newcomer needs and eats on arrival (none where settlers don't eat) |
 | Colony | MaxSettlers | 30 | 1–100 | no newcomers past this many settlers, whatever the camp's level |
 | Colony | FallenReturn | false | none | dead settlers come back at the camp after a few days, with their name, trait, trade and skills (1.5.1); off: death is final. Only a settler who died while it was on comes back |
 | Colony | FallenReturnDays | 3 | 0–30 | with `Colony.FallenReturn` on: the days before they walk back in, one a day, in daylight, while the colony has room for another settler; 0: the same day |
 | Colony | GearWear | 100 | 0–500 | how fast settlers' own tools wear, in percent (1.8.0): at 100 a working settler takes a tool to a station about every two or three game days; 0: nothing wears; on a server, the server's |
 | Colony | EveningGathering | true | none | in the evening, before night, settlers stop work and gather round the colony's fire (the camp with none) |
+| Colony | Yule | true | none | from 20 December to 6 January (the date on the computer running the camp) the colony keeps three Yule nights: a feast if the colony can spare it, and cups at the evening fire to Odin, for a good year and to the year's dead by name (off: no Yule) |
 | Colony | SleepInBeds | true | none | at night a settler with a home lies in their Longhouse bed (off: they stand by it) |
 | Colony | TendFires | true | none | settlers with nothing to do keep the colony's fires fed from its chests (always leaving 10 of the fuel) |
 | Colony | LearningRate | 0.25 | 0.01–5 | practice per action at work (Woodcutting, Farming, Crafting, Fighting) compared with a player's per hit (1 = as fast); was Lumberjack.LearningRate before 0.22 |
@@ -53,13 +56,16 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Farm | WoodCost | 20 | 0–500 | at once; on a server, the server's |
 | Field | WoodCost | 4 | 0–500 | a field marker's cost; at once; on a server, the server's |
 | Memorial | StoneCost | 20 | 0–500 | a memorial stone's cost; at once; on a server, the server's (1.5.1) |
+| Area | WoodCost | 2 | 0–500 | a work area post's cost (an area takes two); on a server, the server's (1.9.0, see [Work areas](Work-areas.md)) |
+| Area | MaxSide | 48 | 16–96 | the longest side of a work area, in metres; areas already marked stay; on a server, the server's (1.9.0) |
+| Area | MaxDistance | 20 | 0–60 | how far past a hut's work radius its work areas may lie, in metres; on a server, the server's (1.9.0) |
 | Watchtower | WoodCost | 20 | 0–500 | at once; on a server, the server's (1.1) |
 | Storehouse | WoodCost | 20 | 0–500 | at once; on a server, the server's (1.5) |
 | Courier | Carry | 50 | 1–500 | what a courier carries a trip at a level-1 storehouse; on a server, the server's (1.5) |
 | Courier | CarryPerLevel | 25 | 0–500 | how many more a trip for each storehouse level above 1; on a server, the server's (1.5) |
 | Mead Hall | WoodCost | 20 | 0–500 | at once; on a server, the server's (1.6) |
 | Cook | CarryCapacity | 20 | 1–100 | how much raw food the Mead Hall's cook carries to the cooking station at once; on a server, the server's (1.6) |
-| Cook | ReserveDays | 2 | 0–10 | days of the settlers' meals the Mead Hall's Kitchen list never uses: the cook makes your dishes only from the food beyond this (0: nothing kept back); on a server, the server's (1.7) |
+| Cook | ReserveDays | 2 | 0–10 | days of the settlers' meals the Mead Hall's Kitchen list never uses: the cook makes your dishes only from the food beyond this (0: nothing kept back, and nothing where settlers don't eat); on a server, the server's (1.7) |
 | Guards | Enabled | true | none | Watchtower guards fight monsters near the colony; off: a guard shelters like any settler (1.1) |
 | Guards | ChaseBeyondPatrol | 10 | 0–50 | metres past their patrol a guard follows a monster before letting it go |
 | Guards | RetreatHealth | 0.3 | 0–0.75 | below this share of their health a guard goes back to their tower to heal (out again at 80%) |
@@ -78,7 +84,7 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Builder | SecondsPerPiece | 2 | 0.5–10 | hammer work per piece |
 | Builder | CarryCapacity | 50 | 1–500 | items fetched per trip |
 | Builder | RebuildMissingPieces | true | true/false | a finished colony building's gone pieces are put back by a builder |
-| Storage | RowsPerLevel | 1 | 0–3 | rows added to a hut's chest per level above 1 (the camp's too since 1.4); never lower it on a world with upgraded huts: items in the rows it takes away may be lost |
+| Storage | RowsPerLevel | 1 | 0–3 | rows added to a hut's chest per level above 1 (the camp's too since 1.4); lowered, a chest that holds more keeps the rows its items need |
 | Placing | RaiseKey | PageUp | none | raise a hut 0.25 m while placing it (your own key, not the server's) |
 | Placing | LowerKey | PageDown | none | lower a hut 0.25 m while placing it (your own key, not the server's) |
 | Creative | CreativeMode | Auto | Auto, Off | creative mode (1.5): Auto turns it on in a world with No build cost and for an admin with debug mode's free building (B); Off never; on a server, the server's |
@@ -92,9 +98,10 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Messages | SmallTalk | true | none | settlers greet you once a day and make small talk above their heads in their free time (needs come first); your own setting |
 | Messages | Language | Game | Game, English, or the name of your own file's language | the language of the mod's words (1.7.0): Game follows Valheim's; English keeps the mod in English whatever the game is set to; see [Your own words](#your-own-words) below; your own setting |
 | Developer | VerboseLog | false | none | write every settler's step to the log (for a bug report); always on in test worlds; your own setting |
+| Developer | SettingsUpdate | 0 | none | kept by the mod, leave it: when an update changes a default, a value still at the old default moves to the new one and a value you chose stays (the log says which); your own file's |
 
 The other Developer settings (`CommandFile`, `SkipIntro`, `AutoStartCharacter`, `AutoStartWorld`, `TestFrameCap`) are for testing
-the mod. Leave them off when playing.
+the mod, so F1 doesn't list them. Leave them off when playing.
 
 ## Your own words
 

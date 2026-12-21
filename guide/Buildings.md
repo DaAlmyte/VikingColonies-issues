@@ -1,5 +1,9 @@
 # Buildings
 
+![The Lumberjack's Hut among the trees, with a lantern by the door](../pictures/1.5.1/01-lumberjacks-hut.jpg)
+
+*The Lumberjack's Hut. Every hut is a Viking building made for its trade.*
+
 A button whose name doesn't say everything (Sound the alarm, Hand over, Auto-hire, Do first, Send away, the guards'
 Role and Orders, Keep in stock's − / + / × and others) tells what it does when you rest the pointer on it, in the
 game's own tooltip box (1.7).
@@ -144,11 +148,26 @@ game's own tooltip box (1.7).
   - A hut can be upgraded to the camp's level at most ("Upgrading to level 3 needs a level 3 Chieftain's Camp"), besides
     needing a Builder's Hut of that level, so each camp level opens the next age of huts. Huts already higher keep their
     level.
+  - **Raise every hut to level N** (1.9.0), on the camp's Hall and Work orders tabs, orders every hut up to the camp's
+    level in one go: the Builder's Huts first (they decide what the others may reach), then the hut nearest the camp,
+    one order every few seconds so your builders take them in that order. The first click shows the whole cost and what
+    the chests still lack; a second click within 5 seconds starts it. A hut whose next level has no room waits a minute
+    and is tried again (the Hall tab says why), a hut you cancel leaves the list, and **Stop raising every hut** ends it
+    (orders already placed stay). It needs a Builder's Hut, and only players who may manage the colony can use it. It
+    takes the huts loaded around you when you click: huts far off in a Watchtower's circle may need another click from
+    nearer. When every hut stands at the new level, the Saga says so.
   - The camp's chest gets a row more per level (`Storage.RowsPerLevel`).
   - Only players who may manage the colony can raise it. The Saga records it, and everyone in the colony's area is
     told. Costs and numbers are settings (`Town Hall.Level2Cost` …, see [Settings](Settings.md)); `Town Hall.Levels =
     false` turns levels off (the colony as before 1.4).
   - A Chieftain's Camp from before 1.4 is level 1. A new camp that takes over a colony keeps the level it had reached.
+- **When you beat a boss** (1.9.0), the colony hears of it and waits for you to come home, for up to three days. Come
+  within 30 m of the camp or a settler in daytime (walking in, through a portal or waking in your bed all count) and
+  the settlers near you turn and cheer, three call out over their heads, and the Saga writes that the colony welcomed
+  you home. With other players on the server, the colony waits for whoever carries the boss's trophy. That evening, at
+  the colony's gathering, the settler who has lived there longest stands and raises two cups, one to Odin and one to
+  you (to "the chieftain" if nobody came home with the trophy in time). A camp founded after a boss fell holds no party
+  for it. Settlers talk about the homecoming for two days.
 - Colony buildings aren't destroyed by falling trees or rolling logs; monsters can still damage them.
 - Only players can damage the camp's chest. Monsters, raids, fire and stray rocks can't break it. You can still remove
   it with the hammer; the Ashlands' heat and lava, the Deep North's cold and a collapse (no support) can still destroy
@@ -338,7 +357,9 @@ game's own tooltip box (1.7).
   (none when less than 10 m is left; its guard still keeps watch). Upgrading or repairing a tower never takes its
   ground away.
 - **Orders** (1.3, its window): **Patrol** (to start: rounds of the colony's buildings) or **Hold post** (no rounds, a
-  gatehouse). With Hold post the guards stand in front of the tower's door, or at its guard post.
+  gatehouse). With Hold post the guards stand in front of the tower's door, or at its guard post, and keep to their watch:
+  a call for help past their patrol doesn't pull them away, though they fight what comes at their post (the alarm still
+  calls them).
 - **Guard post** (the hammer's Misc tab, Wood 4 and a Leather scrap): a round shield on a pole with two spears crossed
   behind it, on a small stone base, built where a tower's guards should stand. While you place it, the circle of the tower it would join shows on the ground. It joins
   the nearest Watchtower whose circle reaches it and that has no post yet; a tower has one post. With Hold post its
@@ -450,6 +471,8 @@ game's own tooltip box (1.7).
 - The camp's circle (`Colony.ColonyRadius`, 50 m) and a circle round each finished Watchtower of the colony (1.1). Huts
   and field markers can stand anywhere in it, and a hut joins the colony whose area holds it: the camp's circle first,
   then the nearest tower's. While you place a hut, rings on the ground show every circle near you.
+- A hut already built upgrades where it stands, even when its next level reaches past the border or a server has made the
+  area smaller since. It never grows into another colony's area.
 - Where settlers live (their free time, the evening, doors, newcomers walking in, death messages) is still the camp's
   circle.
 
