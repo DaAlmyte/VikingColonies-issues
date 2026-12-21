@@ -4,7 +4,7 @@ Problems in VikingColonies we know about, the worst first: what's being done, an
 
 _Last updated 21 December 2026._
 
-VikingColonies 1.9.0 · Played through on Valheim 1.0.21 (November 2026). Its code was checked against Valheim 1.0.32 on 1 December 2026 and still fits; a full play-through on 1.0.32 is still to come.
+VikingColonies 1.9.0 · Played through on Valheim 1.0.21 (November 2026). Its code was checked against the newest Valheim on 21 December 2026 and still fits; a full play-through on it is still to come.
 
 Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies-issues/issues/new/choose), or press **Report a problem** in the Chieftain's Camp's window. Look at [Troubleshooting](Troubleshooting.md) first: it explains the things that work that way on purpose.
 
