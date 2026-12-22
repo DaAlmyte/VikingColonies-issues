@@ -1,5 +1,9 @@
 # Getting started
 
+![The Chieftain's Camp at golden hour, its fire burning beside a lantern post](../pictures/1.7.0/04-camp-golden-hour.jpg)
+
+*The Chieftain's Camp, where every colony starts*
+
 1. Install with a mod manager: **Jotunn**, then **VikingColonies**. Start the game through the mod manager.
 2. Build a **workbench**. The Chieftain's Camp is in the hammer's **Misc** tab and only shows near a workbench.
 3. Build a **Chieftain's Camp** (20 Wood, 10 Stone; called the Town Hall before 1.5.1). Four settlers hear of it and

@@ -2,21 +2,15 @@
 
 What's coming to VikingColonies: the next update, the one or two after it, and ideas for later. This page follows the plan I work from and changes when the plan does.
 
-_Last changed 23 November 2026._
+_Last changed 21 December 2026._
 
-## Now: 1.9.0
+## Now
 
-Coming soon: it's taking a little longer than planned. Anything that isn't ready in time moves to the next update, so it doesn't hold up the rest.
-
-- One order raises every hut to the colony's new age after a boss
-- Yule in the colony: from 20 December, three Yule nights, with a feast and cups at the evening fire to the year's fallen by name
-- Your colony celebrates when you come home with a boss's trophy, and one order raises every hut to the new age
-- Mark a garden for the forager or a wood for the lumberjack with two posts, or a place nobody touches
-- Fixes for problems players reported: see the [known issues](guide/Known-Issues.md).
+Nothing is being readied for release right now: the next updates are below.
 
 ## Next
 
-No dates from here on: two updates a week, new features on Sundays and fixes on Wednesdays.
+No dates on these: each comes out when it's ready.
 
 ### 1.10
 
@@ -47,6 +41,15 @@ Ideas I'd like to build. They may change, move or drop out.
 - Your settlers' trips under way pinned on your own map, and a Far work list in the camp window
 - Old on/off settings from when each feature was new go away, and what they switched is part of every colony. For a gentler game there's the Relaxed preset.
 - Settlers with free time vary what they do and rarely repeat the last thing.
+
+## Just out: 1.9.0
+
+- One order raises every hut to the colony's new age after a boss
+- Yule in the colony: from 20 December, three Yule nights, with a feast and cups at the evening fire to the year's fallen by name
+- Your colony celebrates when you come home with a boss's trophy, and one order raises every hut to the new age
+- Mark a garden for the forager or a wood for the lumberjack with two posts, or a place nobody touches
+
+Everything in each update: the [changelog](https://thunderstore.io/c/valheim/p/DaAlmyte/VikingColonies/changelog/).
 
 ## Your ideas
 

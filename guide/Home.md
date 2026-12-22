@@ -7,6 +7,8 @@
 - [Settlers and jobs](Settlers-and-Jobs.md) explains how settlers live, work and are hired. It covers who they are
   (trade, trait, past), free time and pastimes, tools, outfits and bynames, lumberjack, farmer, forager, builder (building, mending and repairs),
   guards, couriers, the cook, meals, homes, mood, the evening, nights and raids, and getting unstuck.
+- [Work areas](Work-areas.md) shows how to mark a garden for a forager, a wood for a lumberjack, or ground nobody
+  works, with two posts (1.9.0).
 - [Settings](Settings.md) lists every option and what it does.
 - [Multiplayer](Multiplayer.md) is about servers and playing with friends.
 - [Troubleshooting](Troubleshooting.md) covers common problems, other mods, and how to report bugs.
