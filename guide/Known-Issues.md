@@ -2,28 +2,27 @@
 
 Problems in VikingColonies we know about, the worst first: what's being done, and a way round them where there is one.
 
-_Last updated 21 December 2026._
+_Last updated 23 December 2026._
 
-VikingColonies 1.9.0 · Played through on Valheim 1.0.21 (November 2026). Its code was checked against the newest Valheim on 21 December 2026 and still fits; a full play-through on it is still to come.
+VikingColonies 1.9.1 · Works with Valheim 1.0.32 (tested in the game 21 to 23 December 2026).
 
 Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies-issues/issues/new/choose), or press **Report a problem** in the Chieftain's Camp's window. Look at [Troubleshooting](Troubleshooting.md) first: it explains the things that work that way on purpose.
 
 ## Open
 
-- **1.9.0 doesn't start on the Xbox app's Valheim (PC Game Pass)**: the log says "Could not resolve type" and names
-  `ZSteamMatchmaking`. The mod asks for a Steam part of the game that the Game Pass version doesn't have. The Steam
-  version isn't affected. The cause is found and a fix is written, waiting to be tried on Game Pass. Until then, install
-  1.8.1, which doesn't ask for that part and should start: in r2modman or on the Thunderstore page, pick version 1.8.1.
+- **1.9.0 doesn't start on the Xbox app's Valheim (PC Game Pass)**: update to 1.9.1, which should start there. We
+  couldn't try it on Game Pass ourselves, so please tell us in the report whether it works for you. If it doesn't, 1.8.1
+  should: in r2modman or on the Thunderstore page, pick version 1.8.1. The Steam version isn't affected.
   ([#3](https://github.com/DaAlmyte/VikingColonies-issues/issues/3))
-- **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: a fix is being
-  worked on. Until then, Recall (on the settler in the camp's People tab, or in their hut's window) gets them out.
-- **A settler can get stuck against the corner of a hut's workbench near the Chieftain's Camp**: fixed for the next fix
-  release. Until then, Recall gets them out too.
-- **Settlers chop a little weaker on uneven ground**: a fix is written for a coming update. The trees still come down, only
-  slower.
+- **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: a fix is written
+  and comes in the next fix release. Until then, Recall (on the settler in the camp's People tab, or in their hut's
+  window) gets them out.
 
 ## Recently fixed
 
+- **A settler can get stuck against the corner of a hut's workbench near the Chieftain's Camp**: fixed in 1.9.1: update
+  the mod. A settler already stuck there is moved out.
+- **Settlers chop a little weaker on uneven ground**: fixed in 1.9.1: update the mod.
 - **A courier sometimes ends up outside the storehouse's back wall**: fixed in 1.8.1: update the mod. Couriers and
   workers go round by the door to reach a chest behind a wall.
 - **A settler can step onto a lit fire while meeting for a chat**: fixed in 1.8.0: update the mod. Settlers who meet for a
