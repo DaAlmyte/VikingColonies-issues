@@ -2,7 +2,7 @@
 
 Problems in VikingColonies we know about, the worst first: what's being done, and a way round them where there is one.
 
-_Last updated 23 December 2026._
+_Last updated 25 December 2026._
 
 VikingColonies 1.9.1 · Works with Valheim 1.0.32 (tested in the game 21 to 23 December 2026).
 
@@ -17,6 +17,8 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 - **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: a fix is written
   and comes in the next fix release. Until then, Recall (on the settler in the camp's People tab, or in their hut's
   window) gets them out.
+- **A settler standing right up against a wall in a building outside the colony can stay there all night instead of
+  going home to bed**: rare. A fix is written and comes in the next fix release. Recall gets them out here too.
 
 ## Recently fixed
 
