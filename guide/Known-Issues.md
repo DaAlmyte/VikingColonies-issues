@@ -2,7 +2,7 @@
 
 Problems in VikingColonies we know about, the worst first: what's being done, and a way round them where there is one.
 
-_Last updated 25 December 2026._
+_Last updated 26 December 2026._
 
 VikingColonies 1.9.1 · Works with Valheim 1.0.32 (tested in the game 21 to 23 December 2026).
 
@@ -10,10 +10,6 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 
 ## Open
 
-- **1.9.0 doesn't start on the Xbox app's Valheim (PC Game Pass)**: update to 1.9.1, which should start there. We
-  couldn't try it on Game Pass ourselves, so please tell us in the report whether it works for you. If it doesn't, 1.8.1
-  should: in r2modman or on the Thunderstore page, pick version 1.8.1. The Steam version isn't affected.
-  ([#3](https://github.com/DaAlmyte/VikingColonies-issues/issues/3))
 - **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: a fix is written
   and comes in the next fix release. Until then, Recall (on the settler in the camp's People tab, or in their hut's
   window) gets them out.
@@ -22,6 +18,8 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 
 ## Recently fixed
 
+- **1.9.0 doesn't start on the Xbox app's Valheim (PC Game Pass)**: fixed in 1.9.1: update the mod. A player on Game
+  Pass has tried it and it works there. ([#3](https://github.com/DaAlmyte/VikingColonies-issues/issues/3))
 - **A settler can get stuck against the corner of a hut's workbench near the Chieftain's Camp**: fixed in 1.9.1: update
   the mod. A settler already stuck there is moved out.
 - **Settlers chop a little weaker on uneven ground**: fixed in 1.9.1: update the mod.
