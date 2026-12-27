@@ -8,8 +8,8 @@
 2. Build a **workbench**. The Chieftain's Camp is in the hammer's **Misc** tab and only shows near a workbench.
 3. Build a **Chieftain's Camp** (20 Wood, 10 Stone; called the Town Hall before 1.5.1). Four settlers hear of it and
    walk in from around the edge of the colony, each from their own side, and one of them is a builder. The camp's chest (**E**) is the colony's store.
-   A new camp brings settlers only until you have that many in all (four, unless the server changed it): a second camp, or one put up again after you moved,
-   grows by newcomers and by the settlers who walk over from your old camp. Your colony belongs to the character who
+   Every new camp starts with four (unless the server changed it), a second camp too (1.9.2). If you take a camp down and
+   put up another, your old settlers walk over and count as the four, so nobody new comes. Your colony belongs to the character who
    founded it; a new character starts a new one.
    While you place the camp, a dim orange line under the crosshair says if the Black Forest, water or a Greydwarf nest
    is near (1.8). Greydwarfs and Necks come from there, so a camp further off has a quieter start. Until your first

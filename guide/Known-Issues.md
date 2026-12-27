@@ -2,22 +2,23 @@
 
 Problems in VikingColonies we know about, the worst first: what's being done, and a way round them where there is one.
 
-_Last updated 26 December 2026._
+_Last updated 27 December 2026._
 
-VikingColonies 1.9.1 · Works with Valheim 1.0.32 (tested in the game 21 to 23 December 2026).
+VikingColonies 1.9.2 · Works with Valheim 1.0.32 (tested in the game 24 to 27 December 2026).
 
 Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies-issues/issues/new/choose), or press **Report a problem** in the Chieftain's Camp's window. Look at [Troubleshooting](Troubleshooting.md) first: it explains the things that work that way on purpose.
 
 ## Open
 
-- **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: a fix is written
-  and comes in the next fix release. Until then, Recall (on the settler in the camp's People tab, or in their hut's
-  window) gets them out.
-- **A settler standing right up against a wall in a building outside the colony can stay there all night instead of
-  going home to bed**: rare. A fix is written and comes in the next fix release. Recall gets them out here too.
+- **A settler running for shelter can stop for about 3 seconds beside their hut**: they catch on something in the hut's
+  yard, such as the Forager's Hut's beehive or the Farm's fence, then go in by the door. They get out of it without help.
 
 ## Recently fixed
 
+- **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: fixed in 1.9.2:
+  update the mod.
+- **A settler standing right up against a wall in a building outside the colony can stay there all night instead of
+  going home to bed**: fixed in 1.9.2: update the mod.
 - **1.9.0 doesn't start on the Xbox app's Valheim (PC Game Pass)**: fixed in 1.9.1: update the mod. A player on Game
   Pass has tried it and it works there. ([#3](https://github.com/DaAlmyte/VikingColonies-issues/issues/3))
 - **A settler can get stuck against the corner of a hut's workbench near the Chieftain's Camp**: fixed in 1.9.1: update
