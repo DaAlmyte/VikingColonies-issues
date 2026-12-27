@@ -12,6 +12,9 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 
 - **A settler running for shelter can stop for about 3 seconds beside their hut**: they catch on something in the hut's
   yard, such as the Forager's Hut's beehive or the Farm's fence, then go in by the door. They get out of it without help.
+- **A settler inside a field you've fenced can walk into the fence instead of using its gate**: it happens with the gate
+  shut, when they want something inside a hut, such as their bed or a chest. They give up after a while and try again.
+  Leaving the gate open, or a gap in the fence, lets them out. A fix is written and waits for its tests in the game.
 
 ## Recently fixed
 
