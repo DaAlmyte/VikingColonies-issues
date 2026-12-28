@@ -55,6 +55,9 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Forager | CarryCapacity | 20 | 1–200 | items carried before delivering |
 | Farm | WoodCost | 20 | 0–500 | at once; on a server, the server's |
 | Field | WoodCost | 4 | 0–500 | a field marker's cost; at once; on a server, the server's |
+| Area | WoodCost | 2 | 0–500 | a work area post's cost (an area takes two); at once; on a server, the server's |
+| Area | MaxSide | 48 | 16–96 | the longest side of a work area, in metres; areas already marked stay as they are; on a server, the server's |
+| Area | MaxDistance | 20 | 0–60 | how far past a hut's own reach an area given to it may lie, in metres; on a server, the server's |
 | Memorial | StoneCost | 20 | 0–500 | a memorial stone's cost; at once; on a server, the server's (1.5.1) |
 | Area | WoodCost | 2 | 0–500 | a work area post's cost (an area takes two); on a server, the server's (1.9.0, see [Work areas](Work-areas.md)) |
 | Area | MaxSide | 48 | 16–96 | the longest side of a work area, in metres; areas already marked stay; on a server, the server's (1.9.0) |
