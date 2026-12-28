@@ -10,6 +10,9 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 
 ## Open
 
+- **A guard can fight with a Butcher knife, which does nothing to monsters**: it happens when one lies in their
+  Watchtower's chest, or in another chest of the colony while the tower's has no weapon. Keep Butcher knives out of the
+  colony's chests until the next update.
 - **A settler running for shelter can stop for about 3 seconds beside their hut**: they catch on something in the hut's
   yard, such as the Forager's Hut's beehive or the Farm's fence, then go in by the door. They get out of it without help.
 - **A settler inside a field you've fenced can walk into the fence instead of using its gate**: it happens with the gate
