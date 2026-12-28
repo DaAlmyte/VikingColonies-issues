@@ -4,16 +4,12 @@ Problems in VikingColonies we know about, the worst first: what's being done, an
 
 _Last updated 28 December 2026._
 
-VikingColonies 1.9.2 · Works with Valheim 1.0.32 (tested in the game 24 to 27 December 2026).
+VikingColonies 1.9.3 · Works with Valheim 1.0.32 (tested in the game 28 December 2026).
 
 Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies-issues/issues/new/choose), or press **Report a problem** in the Chieftain's Camp's window. Look at [Troubleshooting](Troubleshooting.md) first: it explains the things that work that way on purpose.
 
 ## Open
 
-- **On a server, what you build or put in a chest near many settlers can be gone after you log out**: the settlers' own
-  movements go out to the server first, and with a busy camp around you the rest can wait for minutes. In our test with
-  24 settlers near, a wall and a chest with Amber in it were lost that way. A fix is written and tested, and comes in
-  1.9.3.
 - **A settler running for shelter can stop for about 3 seconds beside their hut**: they catch on something in the hut's
   yard, such as the Forager's Hut's beehive or the Farm's fence, then go in by the door. They get out of it without help.
 - **A settler inside a field you've fenced can walk into the fence instead of using its gate**: it happens with the gate
@@ -22,6 +18,8 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 
 ## Recently fixed
 
+- **On a server, what you build or put in a chest near many settlers can be gone after you log out**: fixed in 1.9.3:
+  update the mod, everyone who plays there. A camp you already have is fixed too.
 - **A settler can keep jumping or walking against a Farm's wall instead of going round to its door**: fixed in 1.9.2:
   update the mod.
 - **A settler standing right up against a wall in a building outside the colony can stay there all night instead of
