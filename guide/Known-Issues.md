@@ -2,7 +2,7 @@
 
 Problems in VikingColonies we know about, the worst first: what's being done, and a way round them where there is one.
 
-_Last updated 28 December 2026._
+_Last updated 29 December 2026._
 
 VikingColonies 1.9.3 · Works with Valheim 1.0.32 (tested in the game 28 December 2026).
 
@@ -13,6 +13,8 @@ Is your problem not here? [Report it](https://github.com/DaAlmyte/VikingColonies
 - **A guard can fight with a Butcher knife, which does nothing to monsters**: it happens when one lies in their
   Watchtower's chest, or in another chest of the colony while the tower's has no weapon. Keep Butcher knives out of the
   colony's chests until the next update.
+- **Recall can leave a settler where they are when they're far away from you**: the window says they were called back,
+  but they haven't moved. Go closer to them and press it again. Fixed in the next update.
 - **A settler running for shelter can stop for about 3 seconds beside their hut**: they catch on something in the hut's
   yard, such as the Forager's Hut's beehive or the Farm's fence, then go in by the door. They get out of it without help.
 - **A settler inside a field you've fenced can walk into the fence instead of using its gate**: it happens with the gate
