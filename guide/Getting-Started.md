@@ -9,7 +9,9 @@
 3. Build a **Chieftain's Camp** (20 Wood, 10 Stone; called the Town Hall before 1.5.1). Four settlers hear of it and
    walk in from around the edge of the colony, each from their own side, and one of them is a builder. The camp's chest (**E**) is the colony's store.
    Every new camp starts with four (unless the server changed it), a second camp too (1.9.2). If you take a camp down and
-   put up another, your old settlers walk over and count as the four, so nobody new comes. Your colony belongs to the character who
+   put up another, your old settlers walk over and count as the four, so nobody new comes. A second
+   camp is a colony of its own, with its own settlers: each hut joins the camp nearest to it and hires only from there.
+   Raising one inside your first camp's area asks "Sure?" first (1.10). Your colony belongs to the character who
    founded it; a new character starts a new one.
    While you place the camp, a dim orange line under the crosshair says if the Black Forest, water or a Greydwarf nest
    is near (1.8). Greydwarfs and Necks come from there, so a camp further off has a quieter start. Until your first
@@ -46,8 +48,8 @@
    settler who falls is gone for good, so build a **Watchtower** (20 Wood) next and put a weapon in its chest for the
    guard.
 9. Keep food in the colony's chests. Every settler eats once a day, the plainest food first, and a hungry one works
-   at half speed. The camp keeps 10 of it for newcomers. Its **Keep in stock** tab, which every hut has too, lists what
-   a chest keeps, and settlers with free time carry what's missing. A **Forager's Hut** (20 Wood) brings home wild
+   at half speed. The camp keeps 10 of it for newcomers (more as the colony grows). Its **Keep in stock** list (on the
+   tab **The camp**; a hut has it on a tab of its own) says what a chest keeps, and settlers with free time carry what's missing. A **Forager's Hut** (20 Wood) brings home wild
    berries and mushrooms (and herbs such as dandelions for you), and its **What to pick…** list chooses the kinds
    (tick flint and branches there if you want them too). Later, a **Farm** (20 Wood) with a Cultivator and seeds in its
    chest grows crops on the fields you mark. Put a **field marker** (Misc tab) near it, then press **E** on the marker

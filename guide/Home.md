@@ -10,6 +10,7 @@
 - [Work areas](Work-areas.md) shows how to mark a garden for a forager, a wood for a lumberjack, or ground nobody
   works, with two posts (1.9.0).
 - [Settings](Settings.md) lists every option and what it does.
+- [Tables](Tables.md) shows how to add rows to the colony's data tables, such as which boss opens which land.
 - [Multiplayer](Multiplayer.md) is about servers and playing with friends.
 - [Troubleshooting](Troubleshooting.md) covers common problems, other mods, and how to report bugs.
 - [Known issues](Known-Issues.md) lists the problems we know about, what's being done, and ways round them. It is on

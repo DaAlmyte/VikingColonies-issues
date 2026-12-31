@@ -14,8 +14,9 @@ game's own tooltip box (1.7).
 - It founds a colony. On first build it adopts nearby settlers without a colony, then tops up to the starting settler
   count (4 by default). Later, any settler without a colony who comes inside its area joins too.
 - **E** opens the 24-slot colony chest. Keep food here for newcomers; settlers eat from any colony chest. The chest
-  keeps 10 food of any kind for newcomers to start with (see its [Keep in stock](#keep-in-stock) list), and settlers eat
-  food beyond that first.
+  keeps 10 food of any kind for newcomers to start with, and the next newcomer's meal once that's more (see its
+  [Keep in stock](#keep-in-stock) list; once you change the list, it keeps what you set), and settlers eat food beyond
+  that first.
 - **Shift+E** opens the colony's window, in five tabs: **Overview** (it opens there, 1.5.1), **People**, **Work**,
   **Saga** and **The camp**.
 
@@ -34,9 +35,9 @@ game's own tooltip box (1.7).
   - **Overview** (1.5.1) shows the colony at a glance, with a box for each part (1.6.0: big numbers, a bar of how full
     the camp is, green for what's well and orange for what needs you). The boxes cover its settlers (how many, of how
     many it may have, and the free beds); food in the camp's chest, what it keeps for newcomers and who is hungry; the
-    colony's mood and the reasons that weigh most across it; what the next newcomer waits for; what the builders still
-    need, with **Hand over**; and, while couriers carry, when the storehouse is full or couriers hold loads with
-    nowhere to put them, with what to do. A **Danger** box shows while monsters are near, and a **Quick start** box
+    colony's mood and the reasons that weigh most across it; what the next newcomer waits for and the food they'll
+    eat; what the builders still need, with **Hand over**; and, while couriers carry, when the storehouse is full or
+    couriers hold loads with nowhere to put them, with what to do. A **Danger** box shows while monsters are near, and a **Quick start** box
     until your first hut (1.8.0; see [Getting started](Getting-Started.md)).
 
     Since 1.7.0 the settlers' box also says who isn't working: "3 not working: 1 without a tool, 2 with nothing to
@@ -123,6 +124,9 @@ game's own tooltip box (1.7).
     got boxed in and was moved out. The last 60 lines are kept with the camp. Beside it sits **the colony's deeds**
     (1.5.1), a table of today and all time: trees felled, harvested and foraged, items carried, pieces mended,
     buildings built, raids held off and settlers lost. Counting began with 1.5.1, so an older colony starts at 0.
+    **What the colony knows** (1.10.0) lists the lands open to it, the ones you've stood in that still wait for a boss
+    ("Swamp (beat The Elder)"), and how many kinds of wild plants, tree seeds, ores and metals have reached its chests.
+    A land opens when the boss before it has fallen (see [Tables](Tables.md)).
   - **The camp** has two boxes side by side (1.7.0; before, two parts one at a time). **Levels** shows the camp's level
     and its next (below), and What's built round its chest. **Keep in stock** (0.21) shows what its chest keeps, as on
     every hut (below). To start, it holds Food (any) × 10, for newcomers.
@@ -223,6 +227,8 @@ game's own tooltip box (1.7).
   ("Enough wood") and start again below it.
 - **Shift+E** shows the worker (name and status), **Hire**, **Fire** and **Auto-hire** (on by default: a hut without a
   worker hires a jobless settler by itself). Firing switches auto-hire off so the same settler isn't re-hired at once.
+  A hut hires only from its own colony, the camp nearest to it when it was placed. If the jobless settlers belong to
+  another camp of yours, Hire says so (1.10).
 - Destroying the hut makes its worker jobless after about 30 seconds. A building has to be missing that long to count
   as gone, so one that is still loading isn't mistaken for a destroyed one.
 - **Take down** (0.23, any finished hut's window; click twice, "Sure? Take it down") sends a builder to take its
@@ -240,6 +246,11 @@ game's own tooltip box (1.7).
   fall when it comes down: move them first to keep them"), so you can move them first (1.6).
 - A new hut only hires once the builder has finished its building. Huts from before 0.3.0 keep working and have a
   **Build** button.
+- (1.10) While you place one, a line under the crosshair says how many trees a new hut's axe could fell within its 40 m:
+  "In reach (40 m): 34 trees it can fell (Pine 22, Beech 12)". Under twelve the line turns orange and ends "little to
+  do here". Trees by your buildings aren't counted, since the lumberjack leaves them standing. Its window says the same
+  at the hut's own reach and axe, and counts the kinds you unticked under **Trees…** apart: "Trees it can fell in reach:
+  34 (Pine 22, Beech 12) · 6 of kinds you keep (see Trees…)".
 
 ## Builder's Hut
 - Cost: 20 Wood (setting `Builder Hut.WoodCost`). Needs a Chieftain's Camp nearby, like the Lumberjack's Hut.
@@ -258,7 +269,8 @@ game's own tooltip box (1.7).
   out in the open yard, is too exposed to use.
 - **Hand over** (0.23, on its Hut tab; MineColonies' arrow) moves what their current order (or the colony's first)
   still needs beyond what the colony's chests hold for them and what they already carry (0.26) from your bag into this
-  chest, as much as you carry ("Handed over 12 Wood, 4 Stone"). Equipped items stay with you.
+  chest, as much as you carry ("Handed over 12 Wood, 4 Stone"). Equipped items stay with you. Your own crafted or
+  partly used items go in as they are (1.10.0), and settlers take plain items from a chest before ones you crafted.
 - A site that waits on you (a tree or rock above their level, a tool, materials, something in the way) holds them for a
   minute at most when there is other work (their own hut before it first stands: see above). They build another hut
   (their own first) and come back after five minutes, once they are free or that hut waits on you too. They say why
@@ -284,6 +296,10 @@ game's own tooltip box (1.7).
   pick. **What to pick…** opens the hut's list, with a tick per kind, where it grows and whether it's food. Everything
   is ticked to start except flint and branches (tick them if you want piles of them); untick what you don't want (each
   hut has its own list).
+- (1.10) While you place one, a line under the crosshair says what it could pick within its 40 m: "In reach (40 m): 16
+  plants to pick (Raspberries 12, Mushroom 4)". Under six the line turns orange and ends "little to do here". Its
+  window says the same at the hut's own reach, with how many are ripe and when the next one is: "In reach: 12 plants,
+  3 ripe, the next ripe in about 2 days". A bush you planted counts, unless it's on a Farm's field.
 
 ## Farm
 - Cost: 20 Wood (setting `Farm.WoodCost`). Needs a Chieftain's Camp nearby.
@@ -312,7 +328,10 @@ game's own tooltip box (1.7).
   **Assign** / **Leave**, and a tick, **New fields join this Farm by themselves** (on).
 
 ## Memorial stone (1.5.1)
-- Where the colony remembers its fallen, a runestone like the game's own (1.6.0; a plain pillar before). It lists every
+- Where the colony remembers its fallen: a tall carved stone of our own (1.10.0; one of the game's runestones before
+  that). Each stone carves its fallen in runes up its ribbon, oldest first, about ten names; a settler who came back
+  keeps their runes, unpainted. When a stone is full, its hover says how many more it can't hold. Stones already raised
+  take the new look; if one now faces a wall, take it down with the hammer and raise it again. It lists every
   settler the colony has lost, their trade, the day and how. Build it from the hammer's Misc tab, inside a colony you
   may manage (the camp is its station), one per colony ("The colony already has a memorial stone"); it costs 20
   Stone (`Memorial.StoneCost`). E reads it like a runestone, 20 lines a page, newest first. See
@@ -361,20 +380,26 @@ game's own tooltip box (1.7).
   a call for help past their patrol doesn't pull them away, though they fight what comes at their post (the alarm still
   calls them).
 - **Guard post** (the hammer's Misc tab, Wood 4 and a Leather scrap): a round shield on a pole with two spears crossed
-  behind it, on a small stone base, built where a tower's guards should stand. While you place it, the circle of the tower it would join shows on the ground. It joins
-  the nearest Watchtower whose circle reaches it and that has no post yet; a tower has one post. With Hold post its
-  guards stand side by side in front of it; on rounds they come back to it between rounds. Hurt or unarmed, they go
-  back to the tower. **E** on the post shows which tower it belongs to, with **Next tower** to give it to another one
-  that reaches it. **Guards to the tower** in the tower's window sends the guards back to its door; the post then stays with
-  no tower until you press Next tower on it. Outside your colony a guard post can't be placed. Take the post down and the guards stand by the tower again; take the tower down and the post waits
-  for the next tower built near it. A post someone chose with the old Post here (before 1.7.0) keeps working until you
-  build a guard post for that tower.
+  behind it, on a small stone base, built where a tower's guards should stand. It can stand anywhere in your colony's
+  area, even far from the tower, at a gate or the swamp's edge. While you place it, a blue ring round it
+  shows the ground its guards will keep watch over ("Guards keep watch 25 m round this post"), and the colony's own area
+  shows in white beside it. It joins the nearest Watchtower that has no post yet; a tower has one post. Its guards walk
+  out to it and keep watch round it: monsters near the post are theirs, and on Patrol their rounds take in the huts
+  near the post. With Hold post they stand side by side in front of it. Hurt or unarmed, they head back to the tower to
+  heal or wait for a weapon; with the tower far off, they go as far as the ground round you reaches and rest there. They stay at the post when you're there and the tower is far behind you, and when you come
+  back from a trip straight to the post they're already there or walking in. **E** on the post shows which tower it
+  belongs to, with **Next tower** to give it to another tower that has no post. **Guards to the tower** in the tower's
+  window sends the guards back to its door; the post then stays with no tower until you press Next tower on it. Outside
+  your colony a guard post can't be placed. Take the post down and the guards go back to the tower; take the tower down
+  and within a minute the post joins another Watchtower of the colony that has no post, or the next one built. Orders changed at the tower reach a guard out at a far post
+  the next time you're near them both; the tower's window says so. A post someone chose with the old Post here (before
+  1.7.0) keeps working until you build a guard post for that tower.
 - No monsters spring up within a finished tower's circle (1.3), as by a workbench or a fire (setting
   `Watchtower.StopsSpawns`).
 - **E** opens storage (the guards' armoury). **Shift+E** shows its guards ("2 of 2: Ulf (Fighting 12, 7 kills): On
   watch; …"), Hire, Fire (one at a time), Auto-hire, Recall, **Role**, **Orders**, where its guards stand (with **Guards to the tower** while
   they stand at a post), what the tower's level
-  gives ("keeps watch and holds the border 25 m around the tower"), and Keep in stock.
+  gives ("keeps watch and holds the border 25 m around"), and Keep in stock.
 
 ## Storehouse
 - (1.5) Cost: 20 Wood (setting `Storehouse.WoodCost`). One per colony, and it needs a **Builder's Hut** in the
@@ -471,6 +496,11 @@ game's own tooltip box (1.7).
 - The camp's circle (`Colony.ColonyRadius`, 50 m) and a circle round each finished Watchtower of the colony (1.1). Huts
   and field markers can stand anywhere in it, and a hut joins the colony whose area holds it: the camp's circle first,
   then the nearest tower's. While you place a hut, rings on the ground show every circle near you.
+- On the minimap and the big map (1.10.0), a thin white line runs along the edge of each colony's land, round the
+  camp and out round its Watchtowers. Once you've been to a colony, your map keeps its line while you're far away, until
+  you leave the world. A tower taken down drops off the line about half a minute after you come near it.
+- The camp's window says what makes the land (1.10.0), on its tab **The camp**: the camp's circle and how many Watchtowers add
+  theirs, and that a Watchtower near the edge reaches further, up to the colony's outer limit.
 - A hut already built upgrades where it stands, even when its next level reaches past the border or a server has made the
   area smaller since. It never grows into another colony's area.
 - Where settlers live (their free time, the evening, doors, newcomers walking in, death messages) is still the camp's
@@ -538,7 +568,7 @@ game's own tooltip box (1.7).
   short of. Off, they leave its chest as you arranged it, and a storehouse being emptied puts nothing in it that it
   doesn't keep.
 - Only players who may manage the colony change a list. A building that never had its list changed keeps nothing,
-  except the camp (10 food).
+  except the camp (10 food, or the next newcomer's meal once that's more: 1.10.0).
 - (1.4.3) A Farm keeps the seeds its fields plant, whether or not they're on its list: one per plot of each field (a
   field of mixed crops shares its plots among them; a bush regrows, so none for it). Other settlers don't eat, burn,
   build with or carry off those, only what the chest holds beyond them. A field of seed carrots, seed turnips or seed

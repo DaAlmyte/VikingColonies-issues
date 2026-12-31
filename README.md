@@ -37,6 +37,10 @@ The more you tell us about what you did just before it happened, the faster it g
 Love something, miss something, or something felt like a chore? [Tell us](../../issues/new?template=feedback.yml).
 Every idea is read.
 
+A line that reads wrong in your language? [Tell us how you'd say
+it](../../issues/new?template=translation_fix.yml). The mod's words in every language are in
+[translations/](translations/).
+
 ## What's coming
 
 The [roadmap](ROADMAP.md) lists the next update, the ones after it and ideas for later. It changes by itself when the
@@ -49,6 +53,7 @@ plan does, and it's in #roadmap on the Discord too.
 - [Settlers and jobs](guide/Settlers-and-Jobs.md) explains how settlers live, work, eat, sleep and feel.
 - [Work areas](guide/Work-areas.md) shows how to mark a garden for a forager, a wood for a lumberjack, or ground nobody works.
 - [Settings](guide/Settings.md) lists every option and what it does.
+- [Tables](guide/Tables.md) shows how to add rows to the colony's data tables, such as which boss opens which land.
 - [Multiplayer](guide/Multiplayer.md) is about servers and playing with friends.
 - [Troubleshooting](guide/Troubleshooting.md) answers common questions and covers other mods and removing the mod.
 

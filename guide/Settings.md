@@ -30,11 +30,13 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Colony | SettlersEat | true | none | settlers eat one food item a day from the colony's chests; one who finds none is hungry |
 | Colony | HungryWorkSpeed | 0.5 | 0.1–1 | how fast a hungry settler works (1 = as fast as a fed one) |
 | Colony | NewcomersPerDay | 1 | 0–5 | newcomers who may arrive each day while there's a free bed and food; 0 = none |
-| Colony | NewcomerFood | 5 | 0–50 | food items in the camp's chest a newcomer needs and eats on arrival (none where settlers don't eat) |
+| Colony | NewcomerFood | 5 | 0–50 | food items in the camp's chest a newcomer needs and eats on arrival in a colony of up to 4; it grows with the colony, to six times this (1.10.0; none where settlers don't eat) |
 | Colony | MaxSettlers | 30 | 1–100 | no newcomers past this many settlers, whatever the camp's level |
 | Colony | FallenReturn | false | none | dead settlers come back at the camp after a few days, with their name, trait, trade and skills (1.5.1); off: death is final. Only a settler who died while it was on comes back |
 | Colony | FallenReturnDays | 3 | 0–30 | with `Colony.FallenReturn` on: the days before they walk back in, one a day, in daylight, while the colony has room for another settler; 0: the same day |
 | Colony | GearWear | 100 | 0–500 | how fast settlers' own tools wear, in percent (1.8.0): at 100 a working settler takes a tool to a station about every two or three game days; 0: nothing wears; on a server, the server's |
+| Colony | Difficulty | Normal | Relaxed, Normal, Hardcore, Custom, FollowWorld | one choice for the colony's numbers (1.10.0). Relaxed: hungry settlers work at 75%, a newcomer needs 3 food, tools wear at half the rate. Normal: the numbers the mod ships with. Hardcore: hungry settlers work at 35%, a newcomer needs 8 food, tools wear half again as fast. Change one of those numbers yourself and it says Custom. FollowWorld picks the row matching the world's own difficulty when the world loads. Updating never changes a number; on a server, the server's |
+| Colony | UseWorldModifiers | true | true/false | settlers' tools wear by the world's own tool wear modifier as well (1.10.0); off: they wear at the normal rate whatever the world is set to; on a server, the server's |
 | Colony | EveningGathering | true | none | in the evening, before night, settlers stop work and gather round the colony's fire (the camp with none) |
 | Colony | Yule | true | none | from 20 December to 6 January (the date on the computer running the camp) the colony keeps three Yule nights: a feast if the colony can spare it, and cups at the evening fire to Odin, for a good year and to the year's dead by name (off: no Yule) |
 | Colony | SleepInBeds | true | none | at night a settler with a home lies in their Longhouse bed (off: they stand by it) |
@@ -55,9 +57,6 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Forager | CarryCapacity | 20 | 1–200 | items carried before delivering |
 | Farm | WoodCost | 20 | 0–500 | at once; on a server, the server's |
 | Field | WoodCost | 4 | 0–500 | a field marker's cost; at once; on a server, the server's |
-| Area | WoodCost | 2 | 0–500 | a work area post's cost (an area takes two); at once; on a server, the server's |
-| Area | MaxSide | 48 | 16–96 | the longest side of a work area, in metres; areas already marked stay as they are; on a server, the server's |
-| Area | MaxDistance | 20 | 0–60 | how far past a hut's own reach an area given to it may lie, in metres; on a server, the server's |
 | Memorial | StoneCost | 20 | 0–500 | a memorial stone's cost; at once; on a server, the server's (1.5.1) |
 | Area | WoodCost | 2 | 0–500 | a work area post's cost (an area takes two); on a server, the server's (1.9.0, see [Work areas](Work-areas.md)) |
 | Area | MaxSide | 48 | 16–96 | the longest side of a work area, in metres; areas already marked stay; on a server, the server's (1.9.0) |
@@ -72,7 +71,7 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Guards | Enabled | true | none | Watchtower guards fight monsters near the colony; off: a guard shelters like any settler (1.1) |
 | Guards | ChaseBeyondPatrol | 10 | 0–50 | metres past their patrol a guard follows a monster before letting it go |
 | Guards | RetreatHealth | 0.3 | 0–0.75 | below this share of their health a guard goes back to their tower to heal (out again at 80%) |
-| Guards | HelpRadius | 80 | 0–300 | how far from their tower a guard comes when a monster attacks someone inside the colony's area (at least twice their patrol; 1.3) |
+| Guards | HelpRadius | 80 | 0–300 | how far from their tower or guard post a guard comes when a monster attacks someone inside the colony's area (at least twice their patrol; 1.3) |
 | Guards | LoadBallistas | true | none | guards on watch keep the colony's ballistas in their patrol loaded from what the chests can spare (1.3) |
 | Watchtower | StopsSpawns | true | none | no monsters spring up within a finished Watchtower's circle, as by a workbench or a fire (1.3) |
 | Farmer | CarryCapacity | 20 | 1–200 | items carried before delivering |
@@ -99,7 +98,7 @@ of 5%. A change is saved at once, and a server never changes these for you.
 | Messages | WordsAboveHeads | true | none | a settler near you who needs you says so above their head; your own setting |
 | Windows | Scale | 1.0 | 0.75–1.5 | the size of VikingColonies' windows on your screen (1.5.1); a window too tall for the screen is made to fit; your own setting |
 | Messages | SmallTalk | true | none | settlers greet you once a day and make small talk above their heads in their free time (needs come first); your own setting |
-| Messages | Language | Game | Game, English, or the name of your own file's language | the language of the mod's words (1.7.0): Game follows Valheim's; English keeps the mod in English whatever the game is set to; see [Your own words](#your-own-words) below; your own setting |
+| Messages | Language | Game | Game, English, German, Spanish, Russian, Ukrainian, Chinese, or the name of your own file's language | the language of the mod's words (1.7.0): Game follows Valheim's (the mod speaks German, Spanish, Russian, Ukrainian and Simplified Chinese since 1.10.0, and English for any other); English keeps the mod in English whatever the game is set to; see [Your own words](#your-own-words) below; your own setting |
 | Developer | VerboseLog | false | none | write every settler's step to the log (for a bug report); always on in test worlds; your own setting |
 | Developer | SettingsUpdate | 0 | none | kept by the mod, leave it: when an update changes a default, a value still at the old default moves to the new one and a value you chose stays (the log says which); your own file's |
 
@@ -108,14 +107,18 @@ the mod, so F1 doesn't list them. Leave them off when playing.
 
 ## Your own words
 
-The mod speaks English for now. Since 1.7.0 you can change any of its words, or put the whole mod in your language, with
-a file of your own. Updates never touch it.
+Since 1.10.0 the mod speaks English, German, Spanish, Russian, Ukrainian and Simplified Chinese, following the language your Valheim
+is set to. The translations are new: a line that reads wrong is welcome on the
+[issues page](https://github.com/DaAlmyte/VikingColonies-issues) or on Discord. Since 1.7.0 you can also change any of
+its words, or put the whole mod in another language, with a file of your own. Updates never touch it, and in German,
+Spanish, Russian, Ukrainian or Chinese your file's lines take the place of the mod's own.
 
 1. Open your profile's folder (r2modman: Settings, Browse profile folder) and make the folder
    `BepInEx/config/VikingColonies/Translations`.
 2. In it, make a file named after the language your Valheim is set to, by Valheim's English name for it: `German.json`,
    `Russian.json`, `French.json`. Save it as UTF-8.
-3. Put in the lines you want to change, copied from the mod's English file (`translations/English.json` on the
+3. Put in the lines you want to change, copied from the mod's file for your language (`translations/German.json`,
+   or `translations/English.json` for a language the mod doesn't speak, on the
    [issues page](https://github.com/DaAlmyte/VikingColonies-issues)) and with your words after the colon:
 
    ```json
@@ -129,8 +132,9 @@ a file of your own. Updates never touch it.
    how many of its lines the mod took, and which it left out and why.
 
 Keep each `{0}`, `{1}` and `<color=...>` of the English line in yours, in any order: the game fills them in. In a line
-with them, a `{` or `}` of your own is written twice (`{{`). A line without them is left out, so the game never shows a wrong number, and the English one shows instead. Every line you
-leave out stays English too. Only the mod's own words (the keys starting `vc_`) can be changed this way.
+with them, a `{` or `}` of your own is written twice (`{{`). A line without them is left out, so the game never shows a
+wrong number. For a line that's left out, and for every line you don't write, the mod's own words in your language show,
+or English where the mod doesn't speak it. Only the mod's own words (the keys starting `vc_`) can be changed this way.
 
 With Messages.Language set to English the mod stays English whatever the game is set to. Set it to your file's name
 (`French`) to see your file while the game is in another language.

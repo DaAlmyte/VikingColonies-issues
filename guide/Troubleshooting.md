@@ -30,8 +30,8 @@
 ## Settlers and newcomers
 
 - **Nobody gets hired**: either every settler already has a job or auto-hire is off (Shift+E on the hut). More
-  settlers come by themselves if you build a Longhouse (free beds) and keep 5 food in the camp's chest. A newcomer
-  then arrives each day.
+  settlers come by themselves if you build a Longhouse (free beds) and keep food in the camp's chest (5 for a small colony, more as it grows; the camp's window
+  says how much). A newcomer then arrives each day.
 - **No newcomers though there's a bed and food**: the colony may be unhappy, and the camp's Overview says so. Choose a
   settler there to see their reasons. A home, meals of several kinds and an evening fire help. Or the camp is full: a
   level 1 camp has room for 10 settlers, so raise it a level (The camp tab).
@@ -110,15 +110,20 @@
   10 m more per level).
 - **"Leaving the trees by your buildings"**: the trees in reach stand within 3 m of something you built, or would fall
   on it, so they're left standing (`Lumberjack.LeaveTreesNearBuildings`).
+- **"Leaving the trees standing in the water"**: every spot to swing an axe from by these trees is under the water, and a
+  lumberjack doesn't wade. Raise the ground beside the tree with the hoe and they fell it a few minutes later.
+  "Leaving the trees too close to a fire to fell" is the same with a fire beside the tree.
 - **"No trees to fell (see Trees…)"**: the hut's level can't fell the kinds in reach (birch and oak need a level 2 hut),
   or you unticked them in the hut's Trees… list.
 - **"Needs a better axe in the colony's chests"**: the hut's level lets them fell these trees, but they only have their
   flint axe. Put an axe the hut's level allows (bronze at level 2) in a chest of the colony's huts; they take it as their own.
 - **The lumberjack doesn't replant**: put a Cultivator in the Lumberjack's Hut's storage (Shift+E on the hut shows
   whether replanting is on), and check the kind's Replant tick on its Trees list.
-- **The lumberjack leaves a tree standing**: one of four things is going on. The kind is unticked from Fell on the
-  hut's Trees list, the trunk stands within 3 m of something you built (`Lumberjack.LeaveTreesNearBuildings`), their
-  axe can't fell it yet, or every way it could fall would hit a building.
+- **The lumberjack leaves a tree standing**: one of these is going on. The kind is unticked from Fell on the hut's
+  Trees list, the trunk stands within 3 m of something you built (`Lumberjack.LeaveTreesNearBuildings`), their axe
+  can't fell it yet, every way it could fall would hit a building or land in a garden or a place left as it is, it's a
+  tree you planted outside a wood you gave the hut, or every spot to swing from is under the water or too close to a
+  fire. Once there's nothing else for them to fell, the hover says which.
 - **The lumberjack says "Enough wood"**: the colony's chests already hold the hut's "Stop at" amount of Wood. Set it to
   "no limit" on the hut's window, or use some wood.
 - **The lumberjack says "Can't reach the hut"**: they can't walk to within 8 m of it (a closed door, stairs they can't

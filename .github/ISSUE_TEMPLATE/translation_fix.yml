@@ -1,0 +1,39 @@
+name: Translation fix
+description: A line that reads wrong in German, Spanish, Russian, Ukrainian or Chinese, or a language you'd like to add
+title: "[Translation] "
+labels: ["translation", "needs triage"]
+body:
+  - type: dropdown
+    id: language
+    attributes:
+      label: Which language?
+      options:
+        - Deutsch (German)
+        - Español (Spanish)
+        - Русский (Russian)
+        - Українська (Ukrainian)
+        - 简体中文 (Simplified Chinese)
+        - Another language (a file of your own)
+    validations:
+      required: true
+  - type: textarea
+    id: line
+    attributes:
+      label: The line as the game shows it
+      description: Copy it as it is, or say where it shows (which window, tab or message). A picture helps, and so does the key if you know it (the files are in translations/ on this page).
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: How you would say it
+      description: Your words, and why if it isn't plain (a wrong word, the game calls it something else, it's cut off, it sounds odd).
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: VikingColonies version
+      description: If you know it
+    validations:
+      required: false
