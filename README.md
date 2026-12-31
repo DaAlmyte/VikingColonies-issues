@@ -39,7 +39,7 @@ Every idea is read.
 
 A line that reads wrong in your language? [Tell us how you'd say
 it](../../issues/new?template=translation_fix.yml). The mod's words in every language are in
-[translations/](translations/).
+[translations/](translations/README.md).
 
 ## What's coming
 

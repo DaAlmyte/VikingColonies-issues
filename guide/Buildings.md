@@ -568,7 +568,7 @@ game's own tooltip box (1.7).
   short of. Off, they leave its chest as you arranged it, and a storehouse being emptied puts nothing in it that it
   doesn't keep.
 - Only players who may manage the colony change a list. A building that never had its list changed keeps nothing,
-  except the camp (10 food, or the next newcomer's meal once that's more: 1.10.0).
+  except the camp (10 food, or since 1.10.0 the next newcomer's meal once that's more).
 - (1.4.3) A Farm keeps the seeds its fields plant, whether or not they're on its list: one per plot of each field (a
   field of mixed crops shares its plots among them; a bush regrows, so none for it). Other settlers don't eat, burn,
   build with or carry off those, only what the chest holds beyond them. A field of seed carrots, seed turnips or seed
